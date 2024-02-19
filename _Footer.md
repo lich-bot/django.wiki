@@ -1,0 +1,1 @@
+https://github.com/lich-bot/django.wiki.git
